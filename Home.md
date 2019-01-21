@@ -15,7 +15,7 @@ This repository is used for:
 - Online Kanban board
 - Issues are used for tracking ongoing tasks
 - All code and prototypes
-- Github Pages site to document outcomes and decisions (for Service Standard assessment and knowledge transfer)
+- Github Pages/Wiki site to document outcomes and decisions (for Service Standard assessment and knowledge transfer)
 - Weeknotes should be published at the end of each week summarising activity and URL circulated to the team and client(s)
 
 ## Slack
